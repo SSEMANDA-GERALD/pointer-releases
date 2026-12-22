@@ -10,7 +10,7 @@ This repository holds the downloads.
 | App             | For                                              | Download                                                                                                                            |
 | --------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Pointer Desktop | Windows 10 or 11 with the PowerPoint desktop app | [Pointer-Desktop-Setup.exe](https://github.com/SSEMANDA-GERALD/pointer-releases/releases/latest/download/Pointer-Desktop-Setup.exe) |
-| Pointer Mobile  | Android phones                                   | Coming soon                                                                                                                         |
+| Pointer Mobile  | Android phones                                   | [Pointer.apk](https://github.com/SSEMANDA-GERALD/pointer-releases/releases/latest/download/Pointer.apk)                             |
 
 Every version, with its checksums, is on the
 [Releases page](https://github.com/SSEMANDA-GERALD/pointer-releases/releases).
@@ -46,8 +46,8 @@ To update, install the new version over the old one. Your sign-in and paired com
 
 ## Checking a download
 
-Each release includes a `.sha256` file with the download's SHA-256 checksum. To check the
-installer in PowerShell:
+Each release includes a `.sha256` file with each download's SHA-256 checksum. To check the
+Windows installer in PowerShell:
 
 ```powershell
 Get-FileHash .\Pointer-Desktop-Setup.exe -Algorithm SHA256
