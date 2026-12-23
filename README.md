@@ -3,7 +3,9 @@
 Pointer turns your phone into a presentation remote: change slides, point at the screen and read
 your speaker notes from anywhere in the room.
 
-This repository holds the downloads.
+Pointer Web runs in your browser with nothing to install: open
+[pointerweb.ten31.workers.dev](https://pointerweb.ten31.workers.dev). This repository holds the
+downloads for the phone and Windows apps.
 
 ## Download
 
@@ -33,7 +35,7 @@ connection during installation. To update, download the latest installer and run
 
 ## Pointer Mobile for Android
 
-Pointer Mobile works with Pointer Web over the internet, and with Pointer Desktop over the same
+Pointer Mobile works with [Pointer Web](https://pointerweb.ten31.workers.dev) over the internet, and with Pointer Desktop over the same
 Wi-Fi, even without internet. It isn't on Google Play yet, so it's installed from the `.apk` file:
 
 1. Open `Pointer.apk` on your phone.
